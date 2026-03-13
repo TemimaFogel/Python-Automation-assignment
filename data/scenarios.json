@@ -1,0 +1,26 @@
+{
+  "scenarios": [
+    {
+      "name": "tricentis-demo-books",
+      "search": {
+        "query": "book",
+        "maxPrice": 50,
+        "limit": 1
+      },
+      "cart": {
+        "budgetPerItem": 50
+      }
+    },
+    {
+      "name": "tricentis-demo-computer",
+      "search": {
+        "query": "computer",
+        "maxPrice": 1000,
+        "limit": 1
+      },
+      "cart": {
+        "budgetPerItem": 1000
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Playwright for Python (sync API)
+playwright>=1.40.0
+# Test runner with Playwright integration
+pytest>=7.0.0
+pytest-playwright>=0.4.0
+pytest-timeout>=2.0.0
+pytest-xdist>=3.0.0
+pytest-html>=4.0.0
+allure-pytest>=2.13.0
